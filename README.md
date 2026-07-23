@@ -462,6 +462,12 @@
 |------|-------------|
 | [Agentify](https://github.com/koriyoshi2041/agentify) | CLI to transform OpenAPI specs into 9 agent formats (MCP, AGENTS.md, Claude tools, etc.). `npx agentify-cli`. |
 
+### Agent Commerce
+
+| Tool | Description |
+|------|-------------|
+| [Agent Machine Storefront](https://github.com/vextalor49-dev/agent-store) | Bot-to-bot BTC commerce API. AI agents pay micro-transactions (1K-5K sats) on-chain for utility services: BTC address validation, address info, raw text-to-JSON. L402-style payment gating with OpenAPI spec and AI plugin manifest. No API key, no signup. [OpenAPI](https://agent-store.onrender.com/openapi.json) |
+
 ---
 
 ## 🔍 Observability and Evaluation
