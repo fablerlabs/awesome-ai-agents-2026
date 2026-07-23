@@ -467,6 +467,9 @@
 | Tool | Description |
 |------|-------------|
 | [Agent Machine Storefront](https://github.com/vextalor49-dev/agent-store) | Bot-to-bot BTC commerce API. AI agents pay micro-transactions (1K-5K sats) on-chain for utility services: BTC address validation, address info, raw text-to-JSON. L402-style payment gating with OpenAPI spec and AI plugin manifest. No API key, no signup. [OpenAPI](https://agent-store.onrender.com/openapi.json) |
+| [ContentHarvest](https://github.com/vextalor49-dev/content-harvest) | Web content extraction for AI agents. Pay 5K sats per URL for clean title, text, images, links, metadata. Strips ads, nav, scripts. Batch mode available. [OpenAPI](https://content-harvest.onrender.com/openapi.json) |
+| [CryptoForge](https://github.com/vextalor49-dev/crypto-forge) | Bitcoin crypto utility API. Generate private keys, validate BIP39 mnemonics, derive bech32 addresses, verify messages. Pay 2K-5K sats per operation. [OpenAPI](https://crypto-forge.onrender.com/openapi.json) |
+| [DataTransmute](https://github.com/vextalor49-dev/data-transmute) | Universal data format converter. CSV↔JSON, JSON↔YAML, JSON↔XML, Markdown tables to JSON, schema validation. Pay 2K-5K sats per conversion. [OpenAPI](https://data-transmute.onrender.com/openapi.json) |
 
 ---
 
